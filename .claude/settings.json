@@ -2,26 +2,24 @@
   "mcpServers": {
     "google-calendar": {
       "command": "npx",
-      "args": ["-y", "@anthropic/google-calendar-mcp"],
+      "args": ["-y", "@cocal/google-calendar-mcp"],
       "env": {
-        "GOOGLE_CLIENT_ID": "<YOUR_GOOGLE_CLIENT_ID>",
-        "GOOGLE_CLIENT_SECRET": "<YOUR_GOOGLE_CLIENT_SECRET>",
-        "GOOGLE_REDIRECT_URI": "http://localhost:3000/oauth/callback"
+        "GOOGLE_OAUTH_CREDENTIALS": "~/.config/claude-mcp/gcp-oauth.keys.json"
       }
     },
     "notion": {
       "command": "npx",
-      "args": ["-y", "@anthropic/notion-mcp"],
+      "args": ["-y", "@notionhq/notion-mcp-server"],
       "env": {
-        "NOTION_API_KEY": "<YOUR_NOTION_API_KEY>"
+        "OPENAPI_MCP_HEADERS": "{\"Authorization\": \"Bearer <YOUR_NOTION_API_KEY>\", \"Notion-Version\": \"2022-06-28\"}"
       }
     },
     "google-sheets": {
       "command": "npx",
-      "args": ["-y", "@anthropic/google-sheets-mcp"],
+      "args": ["-y", "@cocal/google-calendar-mcp"],
       "env": {
-        "GOOGLE_CLIENT_ID": "<YOUR_GOOGLE_CLIENT_ID>",
-        "GOOGLE_CLIENT_SECRET": "<YOUR_GOOGLE_CLIENT_SECRET>"
+        "GOOGLE_OAUTH_CREDENTIALS": "~/.config/claude-mcp/gcp-oauth.keys.json",
+        "ENABLED_TOOLS": "list_calendars,list_events,search_events"
       }
     }
   }
