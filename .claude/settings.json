@@ -1,0 +1,28 @@
+{
+  "mcpServers": {
+    "google-calendar": {
+      "command": "npx",
+      "args": ["-y", "@anthropic/google-calendar-mcp"],
+      "env": {
+        "GOOGLE_CLIENT_ID": "<YOUR_GOOGLE_CLIENT_ID>",
+        "GOOGLE_CLIENT_SECRET": "<YOUR_GOOGLE_CLIENT_SECRET>",
+        "GOOGLE_REDIRECT_URI": "http://localhost:3000/oauth/callback"
+      }
+    },
+    "notion": {
+      "command": "npx",
+      "args": ["-y", "@anthropic/notion-mcp"],
+      "env": {
+        "NOTION_API_KEY": "<YOUR_NOTION_API_KEY>"
+      }
+    },
+    "google-sheets": {
+      "command": "npx",
+      "args": ["-y", "@anthropic/google-sheets-mcp"],
+      "env": {
+        "GOOGLE_CLIENT_ID": "<YOUR_GOOGLE_CLIENT_ID>",
+        "GOOGLE_CLIENT_SECRET": "<YOUR_GOOGLE_CLIENT_SECRET>"
+      }
+    }
+  }
+}
